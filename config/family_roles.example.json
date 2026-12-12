@@ -1,0 +1,9 @@
+{
+  "allowlist": {
+    "parent1@example.com": {"role": "admin", "name": "Parent 1", "display": "Parent 1"},
+    "parent2@example.com": {"role": "parent", "name": "Parent 2", "display": "Parent 2"},
+    "student@example.com": {"role": "student", "name": "Alex", "display": "Alex"}
+  },
+  "student_email_allowed_domains": ["school.example.org"],
+  "student_email_allowed_exact": ["parent1@example.com", "parent2@example.com"]
+}

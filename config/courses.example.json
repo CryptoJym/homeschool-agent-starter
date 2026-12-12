@@ -1,0 +1,49 @@
+{
+  "student_name": "Alex",
+  "grade_level": "7th Grade",
+  "school_name": "Maple Grove Academy",
+  "timezone": "America/Denver",
+  "canvas_base_url": "https://school.instructure.com",
+  "courses": [
+    {
+      "id": 1001,
+      "short": "Math",
+      "canvas_name": "Math 7",
+      "teacher": "Mr. Rivera",
+      "teacher_email": "rivera@school.example.org",
+      "live_note": "Live sessions Mon/Wed 9:30-10:00 AM.",
+      "live_class_url": "https://video.school.example.org/math7",
+      "external_tools": []
+    },
+    {
+      "id": 1002,
+      "short": "History",
+      "canvas_name": "State History",
+      "teacher": "Ms. Chen",
+      "teacher_email": "chen@school.example.org",
+      "live_note": "In-class bellringers often show unsubmitted in Canvas even when completed in class.",
+      "live_class_url": "",
+      "external_tools": []
+    },
+    {
+      "id": 1003,
+      "short": "English",
+      "canvas_name": "English 7",
+      "teacher": "Ms. Alvarez",
+      "teacher_email": "alvarez@school.example.org",
+      "live_note": "External grammar tool scores can lag syncing back to Canvas; daily prompts are paper.",
+      "live_class_url": "https://video.school.example.org/english7",
+      "external_tools": ["NoRedInk"]
+    },
+    {
+      "id": 1004,
+      "short": "Science",
+      "canvas_name": "Science 7",
+      "teacher": "Mr. Brooks",
+      "teacher_email": "brooks@school.example.org",
+      "live_note": "Uses external interactive labs; verify inside the external tool before flagging undone.",
+      "live_class_url": "",
+      "external_tools": ["STEMscopes", "PhET", "Tuva"]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+[
+  {"name": "Fall Break", "start": "2026-10-15", "end": "2026-10-16"},
+  {"name": "Thanksgiving Break", "start": "2026-11-25", "end": "2026-11-27"},
+  {"name": "Winter Break", "start": "2026-12-21", "end": "2027-01-01"},
+  {"name": "Spring Break", "start": "2027-04-05", "end": "2027-04-09"}
+]
